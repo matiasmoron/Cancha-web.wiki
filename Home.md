@@ -1,3 +1,10 @@
+//NO vaan en el document ready, van sueltos
+$(window).load(footerPosition);
+$(window).scroll(footerPosition);
+$(window).on("resize", footerPosition);
+$(document).on("resize", footerPosition);
+
+
 function footerPosition() {
 	if($("main").length){
 		var hcont = $("main").offset().top + $("main").outerHeight(true) + $("footer").outerHeight(true);
