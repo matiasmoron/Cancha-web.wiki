@@ -1,0 +1,1 @@
+ var base        = <?php echo json_encode($base); ?>;
