@@ -1,4 +1,4 @@
-**1. git pull **(actualiza mi local master con lo que hay en el master remoto)
+**1. git pull** (actualiza mi local master con lo que hay en el master remoto)
 
 **2.  git status** (lista todos los archivos modificados en mi master local)
 
