@@ -2,7 +2,7 @@
 
 **2.  'git status'** (lista todos los archivos modificados en mi master local)
 
-**3. 'git add **<ruta del archivo listado en el status>
+**3. 'git add' ** <ruta del archivo listado en el status>
 
 **3.1. 'git add .'** (el punto me agrega todos los archivos que se me listaron en el status)
 
